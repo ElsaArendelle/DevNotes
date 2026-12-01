@@ -12,6 +12,7 @@
 ### 🌐 Web与移动开发
 - **Web开发**: [Web笔记](Web笔记.docx)
 - **Android**: [Android笔记](Android笔记.docx)
+- **Android厂商推送**: [注册与接入流程](Android厂商推送注册与接入流程.md)
 
 ### ⚙️ 系统与数据库
 - **Win32编程**: [Win32笔记](Win32笔记.docx)
